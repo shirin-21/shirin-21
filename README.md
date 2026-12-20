@@ -8,7 +8,7 @@ I'm currently exploring software development, AI/ML and collaborative open-sourc
 
 ### 💻 Technical Skills
 
-- **Languages:** Python, C++, Java
+- **Languages:** Python, C++, C
 - **Web Technologies:** HTML, CSS
 - **Tools:** Git, GitHub, VS Code
 
